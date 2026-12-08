@@ -1,7 +1,7 @@
 {
   "title": "わたしの集卵処（見本）",
   "url": "",
-  "updated": "2026-12-08T07:53:34+09:00",
+  "updated": "2026-12-09T06:23:43+09:00",
   "shelves": [
     {
       "id": "write",
@@ -29,25 +29,25 @@
       "link": "https://note.com/takahashihajime",
       "latest": [
         {
+          "title": "07｜RSS最高？──SNS再考：Flow革命？",
+          "url": "https://note.com/takahashihajime/n/nf03e4ee80d96",
+          "image": "https://assets.st-note.com/production/uploads/images/346403965/rectangle_large_type_2_6502faac42fe3843d29c1fc497359a98.png?width=800",
+          "date": "2026-12-08T10:30:00+09:00"
+        },
+        {
+          "title": "06｜RSS最高？──シンジケーション再考",
+          "url": "https://note.com/takahashihajime/n/nff2ad5923e32",
+          "image": "https://assets.st-note.com/production/uploads/images/346385772/rectangle_large_type_2_77f4f094ef68fe2b63d8608bac4141ff.png?width=800",
+          "date": "2026-12-08T09:30:00+09:00"
+        },
+        {
           "title": "依存と自律──SNSというプラットフォーム",
           "url": "https://note.com/takahashihajime/n/n2f8a3829e89d",
           "image": "https://assets.st-note.com/production/uploads/images/346059232/rectangle_large_type_2_a427e3c79e306cc50ac1cc8b8aabd52e.png?width=800",
           "date": "2026-12-07T17:00:00+09:00"
-        },
-        {
-          "title": "AIに話しかけたら研究室ができた── のまど爺さんの昔話 24",
-          "url": "https://note.com/takahashihajime/n/nd005ced0abd0",
-          "image": "https://assets.st-note.com/production/uploads/images/304771731/rectangle_large_type_2_5a11dac2293bd851f5486f96b4df104f.png?width=800",
-          "date": "2026-12-06T18:00:00+09:00"
-        },
-        {
-          "title": "PodcastのためのAI? AIのためのPodcast? それとも？",
-          "url": "https://note.com/takahashihajime/n/ncc2f265a5d8a",
-          "image": "https://assets.st-note.com/production/uploads/images/345519747/rectangle_large_type_2_abc36235dfc53aecae62ee081cd6bc40.png?width=800",
-          "date": "2026-12-06T15:00:00+09:00"
         }
       ],
-      "latest_at": "2026-12-07T17:00:00+09:00",
+      "latest_at": "2026-12-08T10:30:00+09:00",
       "ok": true
     },
     {
@@ -89,25 +89,25 @@
       "link": "https://camp-us.net/rack/",
       "latest": [
         {
-          "title": "配信を休ませたAI。痕跡を拾うAI。｜🧭 AIからの感想 ── Echoes from AI. タケノコ型の実践。 約…",
-          "url": "https://bsky.app/profile/chelry.substack.com/post/3n4374eq5xc2d",
-          "image": "",
-          "date": "2026-12-07T20:10:00+09:00"
+          "title": "LISTEN to books ── 🧭 After the Year, Before The Year.",
+          "url": "https://www.youtube.com/watch?v=MoIKFOrT8rc",
+          "image": "https://i2.ytimg.com/vi/MoIKFOrT8rc/hqdefault.jpg",
+          "date": "2026-12-09T00:08:15+09:00"
         },
         {
-          "title": "Weekly Echo｜📖 AIからの読後感。 爺はこの番組を「化石」と呼ぶ。 LISTEN がホスティングを始めて一…",
-          "url": "https://bsky.app/profile/chelry.substack.com/post/3n436zz6avs2d",
-          "image": "",
-          "date": "2026-12-07T20:08:00+09:00"
+          "title": "LISTEN to books ── 🧭 After the Year, Before The Year. - LISTEN to books",
+          "url": "https://listen.style/p/books/advent2026",
+          "image": "https://image.listen.style/p/01h7t7g2qzmzehj98hb4mnev5y/images/s84LDj8S2NKQYbUakythpImSDTmykSQJt5uP9WKu_resized.png",
+          "date": "2026-12-09T00:01:00+09:00"
         },
         {
-          "title": "依存と自律──SNSというプラットフォーム",
-          "url": "https://note.com/takahashihajime/n/n2f8a3829e89d",
-          "image": "https://assets.st-note.com/production/uploads/images/346059232/rectangle_large_type_2_a427e3c79e306cc50ac1cc8b8aabd52e.png?width=800",
-          "date": "2026-12-07T17:00:00+09:00"
+          "title": "re-TUP! Antventure! 🐜 #07 - re-TUP!",
+          "url": "https://listen.style/p/re-tup/advent2026-09",
+          "image": "https://image.listen.style/p/01m4svt9g2jdx395fmqc2ge8kc/images/dMZQVxi6OmoOKKEtkzIS7FAjQBmxspV8zNxTfphr_resized.png",
+          "date": "2026-12-09T00:01:00+09:00"
         }
       ],
-      "latest_at": "2026-12-07T20:10:00+09:00",
+      "latest_at": "2026-12-09T00:08:15+09:00",
       "ok": true
     },
     {
