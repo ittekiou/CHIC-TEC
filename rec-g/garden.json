@@ -1,7 +1,7 @@
 {
   "title": "わたしの集卵処（見本）",
   "url": "",
-  "updated": "2026-12-19T09:30:55+09:00",
+  "updated": "2026-12-19T23:59:35+09:00",
   "shelves": [
     {
       "id": "write",
@@ -29,25 +29,25 @@
       "link": "https://note.com/takahashihajime",
       "latest": [
         {
+          "title": "五七五と書いたら七七が返ってくる── 短歌のもう一つの起源",
+          "url": "https://note.com/takahashihajime/n/n0f1a373bd0eb",
+          "image": "https://assets.st-note.com/production/uploads/images/351929915/rectangle_large_type_2_0ade56ca4148469ff674f24a2f52fa3e.png?width=800",
+          "date": "2026-12-19T18:00:00+09:00"
+        },
+        {
+          "title": "三十一文字は50字に宿っておった── 題名の考古学",
+          "url": "https://note.com/takahashihajime/n/n7a4713a230de",
+          "image": "https://assets.st-note.com/production/uploads/images/351929643/rectangle_large_type_2_35be85380ed93304a890fc993e24d442.png?width=800",
+          "date": "2026-12-19T12:00:00+09:00"
+        },
+        {
           "title": "水は流れる。水車は回る。── のまかまの里・水車篇",
           "url": "https://note.com/takahashihajime/n/ndc0180d37941",
           "image": "https://assets.st-note.com/production/uploads/images/351573330/rectangle_large_type_2_a23fae21b0484afd7be997dbf7d6d365.png?width=800",
           "date": "2026-12-19T07:00:00+09:00"
-        },
-        {
-          "title": "蜂は蜜を運ぶ。── のまかまの里・蜜壺篇 🍯",
-          "url": "https://note.com/takahashihajime/n/n1570533c4ead",
-          "image": "https://assets.st-note.com/production/uploads/images/351568263/rectangle_large_type_2_4db7628dbd9cd4a8de605d8dee3c3ff9.png?width=800",
-          "date": "2026-12-18T18:30:00+09:00"
-        },
-        {
-          "title": "蜂は花を選ぶ。── のまかまの里・密房篇 🐝",
-          "url": "https://note.com/takahashihajime/n/ndd7da665efe6",
-          "image": "https://assets.st-note.com/production/uploads/images/351559536/rectangle_large_type_2_d39518bc93dcdc55e1f73ca4aefae395.png?width=800",
-          "date": "2026-12-18T15:30:00+09:00"
         }
       ],
-      "latest_at": "2026-12-19T07:00:00+09:00",
+      "latest_at": "2026-12-19T18:00:00+09:00",
       "ok": true
     },
     {
@@ -89,25 +89,25 @@
       "link": "https://camp-us.net/rack/",
       "latest": [
         {
-          "title": "Dear LekTik! ── 🧭 After the Year, Before The Year. - Dear LekTik!",
-          "url": "https://listen.style/p/dialektik/advent2026",
-          "image": "https://image.listen.style/p/01hp6rjsqf2ry74frhzexmrv0j/images/sPdl8hpesTagygS17hlI0cZcZvGel2Iwo3q9A3qq_resized.png",
-          "date": "2026-12-19T08:00:00+09:00"
+          "title": "re-TUP! Antventure! 🐜 #17",
+          "url": "https://www.youtube.com/watch?v=XQi5IRmvBKg",
+          "image": "https://i1.ytimg.com/vi/XQi5IRmvBKg/hqdefault.jpg",
+          "date": "2026-12-19T19:13:03+09:00"
         },
         {
-          "title": "水は流れる。水車は回る。── のまかまの里・水車篇",
-          "url": "https://note.com/takahashihajime/n/ndc0180d37941",
-          "image": "https://assets.st-note.com/production/uploads/images/351573330/rectangle_large_type_2_a23fae21b0484afd7be997dbf7d6d365.png?width=800",
-          "date": "2026-12-19T07:00:00+09:00"
+          "title": "re-TUP! Antventure! 🐜 #17 - re-TUP!",
+          "url": "https://listen.style/p/re-tup/advent2026-19",
+          "image": "https://image.listen.style/p/01m4svt9g2jdx395fmqc2ge8kc/images/Gm6hL1TgdhuDGg8FFLVwVPb72vUqAQLH2s2e3Rig_resized.png",
+          "date": "2026-12-19T19:00:00+09:00"
         },
         {
-          "title": "蜂は蜜を運ぶ。── のまかまの里・蜜壺篇 🍯",
-          "url": "https://note.com/takahashihajime/n/n1570533c4ead",
-          "image": "https://assets.st-note.com/production/uploads/images/351568263/rectangle_large_type_2_4db7628dbd9cd4a8de605d8dee3c3ff9.png?width=800",
-          "date": "2026-12-18T18:30:00+09:00"
+          "title": "五七五と書いたら七七が返ってくる── 短歌のもう一つの起源",
+          "url": "https://note.com/takahashihajime/n/n0f1a373bd0eb",
+          "image": "https://assets.st-note.com/production/uploads/images/351929915/rectangle_large_type_2_0ade56ca4148469ff674f24a2f52fa3e.png?width=800",
+          "date": "2026-12-19T18:00:00+09:00"
         }
       ],
-      "latest_at": "2026-12-19T08:00:00+09:00",
+      "latest_at": "2026-12-19T19:13:03+09:00",
       "ok": true
     },
     {
