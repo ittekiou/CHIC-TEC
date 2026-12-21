@@ -4,7 +4,7 @@
   "url": "https://ittekiou.github.io/CHIC-TEC/",
   "about": "DyXis の私書箱（P.O. Box）。本拠地はそのまま、仮の住所を期間限定で。",
   "lang": "ja",
-  "updated": "2026-11-11",
+  "updated": "2026-12-22",
   "feeds": [
     { "title": "CHIC TEC の書き込み", "url": "https://github.com/ittekiou/CHIC-TEC/commits/main.atom" }
   ],
