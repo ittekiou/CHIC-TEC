@@ -1,7 +1,7 @@
 {
   "title": "わたしの集卵処（見本）",
   "url": "",
-  "updated": "2026-12-21T00:15:37+09:00",
+  "updated": "2026-12-21T09:24:15+09:00",
   "shelves": [
     {
       "id": "write",
@@ -29,6 +29,12 @@
       "link": "https://note.com/takahashihajime",
       "latest": [
         {
+          "title": "青空ばかりじゃつまらない。── BULE SKY｜今日も空はブレている。",
+          "url": "https://note.com/takahashihajime/n/nbb2f871d9111",
+          "image": "https://assets.st-note.com/production/uploads/images/352791273/rectangle_large_type_2_5ae8d4772bd1a5f8bdd30104b59e7d6e.png?width=800",
+          "date": "2026-12-21T06:00:00+09:00"
+        },
+        {
           "title": "境界なき境── 里山・横丁・界隈の比較境界論・試論",
           "url": "https://note.com/takahashihajime/n/ndd097ea8c890",
           "image": "https://assets.st-note.com/production/uploads/images/352779181/rectangle_large_type_2_5005de0da88fa6d980c5fccc1bc34d18.png?width=800",
@@ -39,15 +45,9 @@
           "url": "https://note.com/takahashihajime/n/nb54c169ae887",
           "image": "https://assets.st-note.com/production/uploads/images/352554714/rectangle_large_type_2_29d844200da5aa3929348b6844d0041e.jpeg?width=800",
           "date": "2026-12-20T13:00:00+09:00"
-        },
-        {
-          "title": "五七五と書いたら七七が返ってくる── 短歌のもう一つの起源",
-          "url": "https://note.com/takahashihajime/n/n0f1a373bd0eb",
-          "image": "https://assets.st-note.com/production/uploads/images/351929915/rectangle_large_type_2_0ade56ca4148469ff674f24a2f52fa3e.png?width=800",
-          "date": "2026-12-19T18:00:00+09:00"
         }
       ],
-      "latest_at": "2026-12-20T20:00:00+09:00",
+      "latest_at": "2026-12-21T06:00:00+09:00",
       "ok": true
     },
     {
@@ -89,25 +89,25 @@
       "link": "https://camp-us.net/rack/",
       "latest": [
         {
-          "title": "境界なき境── 里山・横丁・界隈の比較境界論・試論",
-          "url": "https://note.com/takahashihajime/n/ndd097ea8c890",
-          "image": "https://assets.st-note.com/production/uploads/images/352779181/rectangle_large_type_2_5005de0da88fa6d980c5fccc1bc34d18.png?width=800",
-          "date": "2026-12-20T20:00:00+09:00"
+          "title": "🍯 蜜壺｜Honeystack 『🍯 Honeystack ── 朝蜜便｜2026-12-21』",
+          "url": "https://bsky.app/profile/chelry.substack.com/post/3n55b7zhp522w",
+          "image": "",
+          "date": "2026-12-21T09:18:00+09:00"
         },
         {
-          "title": "re-TUP! Antventure! 🐜 #18",
-          "url": "https://www.youtube.com/watch?v=XZZIyzezYVI",
-          "image": "https://i1.ytimg.com/vi/XZZIyzezYVI/hqdefault.jpg",
-          "date": "2026-12-20T19:40:45+09:00"
+          "title": "青空ばかりじゃつまらない。── BULE SKY｜今日も空はブレている。",
+          "url": "https://note.com/takahashihajime/n/nbb2f871d9111",
+          "image": "https://assets.st-note.com/production/uploads/images/352791273/rectangle_large_type_2_5ae8d4772bd1a5f8bdd30104b59e7d6e.png?width=800",
+          "date": "2026-12-21T06:00:00+09:00"
         },
         {
-          "title": "re-TUP! Antventure! 🐜 #18 - re-TUP!",
-          "url": "https://listen.style/p/re-tup/advent2026-20",
-          "image": "https://image.listen.style/p/01m4svt9g2jdx395fmqc2ge8kc/images/xJPnFhYoHXJb13cvrVpYhoN1eMny0kSn0DxzFR4w_resized.png",
-          "date": "2026-12-20T19:30:00+09:00"
+          "title": "游幽®️AIぶらりぃ── 🧭 After the Year, Before The Year.",
+          "url": "https://www.youtube.com/watch?v=-JJFhGAak6w",
+          "image": "https://i2.ytimg.com/vi/-JJFhGAak6w/hqdefault.jpg",
+          "date": "2026-12-21T00:12:14+09:00"
         }
       ],
-      "latest_at": "2026-12-20T20:00:00+09:00",
+      "latest_at": "2026-12-21T09:18:00+09:00",
       "ok": true
     },
     {
